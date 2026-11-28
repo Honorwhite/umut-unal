@@ -1,0 +1,48 @@
+# SEO & Performance Configuration - Doç. Dr. Umut Ünal (www.drumutunal.com)
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Force HTTPS and www
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} !^www\.drumutunal\.com$ [NC]
+  RewriteRule ^(.*)$ https://www.drumutunal.com/$1 [R=301,L]
+
+  # Redirect /index.html to / (prevent duplicate homepage indexing)
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ https://www.drumutunal.com/ [R=301,L]
+</IfModule>
+
+# Custom 404 Error Page
+ErrorDocument 404 /404.html
+
+# UTF-8 Encoding for text/llms files
+AddDefaultCharset UTF-8
+<FilesMatch "^llms(-full)?\.txt$">
+  ForceType "text/plain; charset=utf-8"
+</FilesMatch>
+
+# Gzip Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+# Browser Caching
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpg "access plus 6 months"
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+# Security & SEO Headers
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

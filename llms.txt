@@ -1,0 +1,41 @@
+# Doç. Dr. Umut Ünal — Üroloji Uzmanı (Adana)
+
+> Doç. Dr. Umut Ünal, Adana Özel Medline Hastanesi'nde görev yapan Üroloji Uzmanıdır. 2011 yılından bu yana üroonkoloji (ürolojik kanser cerrahisi), HoLEP lazer prostat ameliyatı, kapalı böbrek taşı tedavisi (RIRS, URS, PNL), robotik ve laparoskopik cerrahi, ESWT şok dalga tedavisi, mikroskopik varikoselektomi ve çocuk ürolojisi alanlarında modern ve minimal invaziv tedaviler sunmaktadır.
+
+## Temel Bilgiler
+- **Hekim:** Doç. Dr. Umut Ünal
+- **Uzmanlık Alanı:** Üroloji (Üroonkoloji, Endoüroloji, Androloji, Pediatrik Üroloji)
+- **Görev Yeri:** Özel Medline Adana Hastanesi, Belediye Evleri Mah. Turgut Özal Bulvarı No: 234, Çukurova / Adana, Türkiye
+- **Telefon / Randevu:** +90 322 455 25 50 (0322 455 25 50)
+- **Çalışma Saatleri:** Pazartesi - Cuma 08:30 - 18:00, Cumartesi 08:30 - 14:00
+- **Web Sitesi:** https://www.drumutunal.com/
+- **Instagram:** https://www.instagram.com/doc.dr.umutunal/
+- **Google Haritalar:** https://maps.app.goo.gl/REhoyiX5KBfDFQTEA
+
+## Ana Sayfalar
+- [Anasayfa](https://www.drumutunal.com/): Doç. Dr. Umut Ünal genel tanıtım, uzmanlık alanları, hasta yorumları ve sıkça sorulan sorular.
+- [Hakkında ve Özgeçmiş](https://www.drumutunal.com/hakkimizda.html): Eğitim hayatı (Eskişehir Osmangazi Üniversitesi Tıp Fakültesi 2008, Adana Numune EAH Üroloji 2015, ÜAK Doçentlik 2024), kariyer geçmişi ve tam ilgi alanları listesi.
+- [Hizmetlerimiz](https://www.drumutunal.com/hizmetlerimiz.html): Tüm ürolojik tanı, tedavi ve cerrahi tecrübe alanları.
+- [Hasta Yorumları](https://www.drumutunal.com/yorumlar.html): Doğrulanmış gerçek hasta deneyimleri ve değerlendirmeleri.
+- [İletişim ve Randevu](https://www.drumutunal.com/iletisim.html): Özel Medline Adana Hastanesi adres, telefon, harita ve çalışma saatleri.
+
+## Tedavi ve Cerrahi Alanları
+- [HoLEP (Lazerle Prostat Ameliyatı)](https://www.drumutunal.com/holep.html): İyi huylu prostat büyümesinde (BPH) kapalı lazer teknolojisi ile kanamasız ve kalıcı tedavi.
+- [Taş Hastalıkları](https://www.drumutunal.com/tas-hastaliklari.html): Böbrek ve üreter taşlarında RIRS (fleksibl üreterorenoskopi), URS ve perkütan nefrolitotomi (PNL).
+- [Ürolojik Kanser Cerrahisi (Üroonkoloji)](https://www.drumutunal.com/kanser-cerrahisi.html): Böbrek kanseri (nefrektomi), prostat kanseri, mesane ve testis tümörlerinde kapalı onkolojik cerrahi.
+- [Robotik ve Laparoskopik Cerrahi](https://www.drumutunal.com/robotik-ve-laparoskopik-cerrahi.html): Böbrek, prostat ve mesane hastalıklarında minimal invaziv kapalı cerrahi operasyonlar.
+- [ESWT (Şok Dalga Tedavisi)](https://www.drumutunal.com/eswt.html): Sertleşme problemi (erektil disfonksiyon), Peyronie hastalığı ve kronik prostatitte ilaçsız ve ameliyatsız şok dalga tedavisi.
+- [Mikroskopik Varikoselektomi](https://www.drumutunal.com/mikroskopik-varikoselektomi.html): Erkek infertilitesi (kısırlık) ve varikosel tedavisinde altın standart mikrocerrahi operasyon.
+- [Çocuk Ürolojisi](https://www.drumutunal.com/cocuk-urolojisi.html): Hipospadias (peygamber sünneti), inmemiş testis (kriptorşidizm), vezikoüreteral reflü (VUR) ve UPJ darlığı tedavisi.
+
+## Sağlık Rehberi ve Makaleler
+- [Blog Ana Sayfası](https://www.drumutunal.com/blog.html): Güncel üroloji makaleleri ve hasta bilgilendirme rehberleri.
+- [HoLEP ile Lazerle Prostat Tedavisi Nedir, Nasıl Yapılır?](https://www.drumutunal.com/blog-holep-prostat-tedavisi.html)
+- [Böbrek Taşı Belirtileri ve Kapalı (Lazer) Taş Tedavisi](https://www.drumutunal.com/blog-bobrek-tasi-belirtileri-tedavisi.html)
+- [ESWT ile İlaçsız Sertleşme Tedavisi](https://www.drumutunal.com/blog-eswt-sertlesme-tedavisi.html)
+- [Varikosel Nedir? Mikroskopik Varikoselektomi](https://www.drumutunal.com/blog-varikosel-ve-mikrocerrahi.html)
+- [Ürolojik Kanserlerde Laparoskopik ve Robotik Cerrahi](https://www.drumutunal.com/blog-urolojik-kanserler-ve-robotik-cerrahi.html)
+- [Çocuklarda İnmemiş Testis ve Hipospadias Tedavisi](https://www.drumutunal.com/blog-cocuklarda-inmemis-testis-ve-hipospadias.html)
+
+## Tam Bilgi Dosyası
+- [LLMs Full](https://www.drumutunal.com/llms-full.txt): Yapay zeka sistemleri için kapsamlı özgeçmiş, tedavi protokolleri ve sıkça sorulan sorular dokümanı.
